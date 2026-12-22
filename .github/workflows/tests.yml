@@ -6,7 +6,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Install poetry
         run: pipx install poetry
       - name: Set up Python
@@ -23,7 +23,7 @@ jobs:
     timeout-minutes: 60
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Install poetry
         run: pipx install poetry
       - name: Set up Python
@@ -41,7 +41,7 @@ jobs:
         run: poetry run pytest --alluredir=allure-results
 
       - name: get allure history
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         if: always()
         continue-on-error: true
         with:
