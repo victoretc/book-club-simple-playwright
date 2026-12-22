@@ -1,0 +1,28 @@
+[project]
+name = "book-club-simple-playwright"
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "ruff (>=0.15.4,<0.16.0)",
+    "pre-commit (>=4.5.1,<5.0.0)",
+    "pytest-playwright (>=0.10.0,<0.11.0)",
+    "allure-pytest (>=2.16.2,<3.0.0)",
+    "mimesis (>=23.0.0,<24.0.0)",
+    "python-slugify (>=9.2.1,<10.0.0)",
+    "mypy (>=2.5.0,<3.0.0)",
+    "restcodegen (>=2.0.1,<3.0.0)",
+    "pytest-xdist (>=3.9.0,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry]
+package-mode = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--alluredir=allure-results --clean-alluredir --video=on --screenshot=on -n 2"
