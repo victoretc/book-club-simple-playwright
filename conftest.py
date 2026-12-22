@@ -12,7 +12,7 @@ from components.toast_notification import ToastNotification
 from pages.club_page import ClubPage
 from pages.home_page import HomePage
 
-BASE_URL = os.getenv("BASE_URL", "http://localhost:5174")
+BASE_URL = os.getenv("BASE_URL", "http://localhost:5173")
 
 _ru = Field(Locale.RU)
 _en = Field(Locale.EN)

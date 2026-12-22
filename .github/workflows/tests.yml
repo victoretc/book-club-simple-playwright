@@ -2,6 +2,9 @@ name: Testing book-club-simple-playwright
 
 on: push
 
+permissions:
+  contents: write
+
 jobs:
   lint:
     runs-on: ubuntu-latest
